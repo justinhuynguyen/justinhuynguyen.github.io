@@ -1,0 +1,123 @@
+@font-face {
+	font-family: "League Gothic";
+	src: url(LeagueGothic-Regular.woff), url(LeagueGothic-Regular.woff2);
+	font-weight: lighter;
+}
+body {
+	background-color: #33ff00;
+}
+h1 {
+	font-family: League Gothic;
+	color: black;
+	font-size: 70px;
+	letter-spacing: 4.0px;
+	width: fit-content;
+	margin-left: auto;
+}
+h1:hover {
+	color: #33ff00;
+	background-color: black;
+}
+ul {
+	font-family: League Gothic;
+	color: gray;
+	font-size: 30px;
+	letter-spacing: 3.0px;
+}
+a:link, a:visited {
+	color: #ff00ca;
+}
+a:hover {
+	color: #0029ff;
+	background-color: #ff00ca;
+}
+.list-container p {
+    width: fit-content;
+    margin-left: auto;
+    margin-right: 50px;
+}
+.background-list-container p{
+    width: fit-content;
+    margin-left: auto;
+    margin-right: 50px;
+    line-height: 5px;
+    font-size: 25px;
+}
+.background-list-container li{
+    font-size: 25px;
+    line-height: 5px;
+    letter-spacing: 3.0px;
+}
+p {
+	font-family: League Gothic;
+	color: black;
+	font-size: 30px;
+	line-height: 1.4em;
+	width: 540px;
+    padding: 20px;
+}
+.background-1 {
+    display: flex;
+    align-items: flex-start;
+}
+.p1 {
+	margin-top: 3;
+    margin-left: auto;
+    width: 540px;
+    text-align: right;
+}
+.background-1 img{
+	margin-left: 30px;
+	margin-top: 40px;
+}
+.background-2 {
+    display: flex;
+    align-items: flex-start;
+}
+.p2 {
+	margin-top: 20;
+    width: 540px;
+    text-align: left;
+}
+.background-2 img{
+	margin-left: 500px;
+	margin-top: 30px;
+}
+.background-3 {
+    display: flex;
+    align-items: flex-start;
+}
+.p3 {
+	margin-top: 3;
+    margin-left: auto;
+    width: 540px;
+    text-align: right;
+}
+.background-3 img{
+	margin-left: 20px;
+	margin-top: 30px;
+}
+.background-4 {
+    display: flex;
+    align-items: flex-start;
+}
+.p4 {
+	margin-top: 20;
+    width: 650px;
+    text-align: left;
+}
+.background-4 img{
+	margin-left: 400px;
+	margin-top: 30px;
+}
+.background-1:hover, .background-2:hover, .background-3:hover, .background-4:hover {
+    background-color: black;
+}
+.background-1:hover .p1, .background-2:hover .p2,.background-3:hover .p3, .background-4:hover .p4 {
+	background-color: black;
+	color: #33ff00;
+}		
+#collection {
+	margin-top: 9px;
+	margin-left: 500px;
+}
