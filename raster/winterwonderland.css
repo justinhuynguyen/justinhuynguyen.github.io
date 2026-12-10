@@ -1,0 +1,44 @@
+body {
+	background-image: url("winterwonderland.png");
+	background-size: 100% auto;
+	background-attachment: fixed;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+h1 {
+	color: white;
+	font-family: Courier;
+	text-align: left;
+	margin-top: 20%;
+	margin-left: 5%;
+	font-weight: lighter;
+}
+
+img {
+	position: fixed ;
+  	right: 20%;
+  	top: 23%;
+  	filter: blur(0.6px) sepia(5%) brightness(110%);
+}
+
+img:hover {
+  filter: blur(0px) sepia(0%);
+}
+
+footer svg {
+  fill:white;
+  display: block;
+  margin-left: 10px;
+  margin-right: auto;
+  margin-top: 350px;
+  transform: translateX(50px); 
+}
+
+footer svg path:hover {
+  	filter: blur(1px); 
+}
+
+footer svg path:active {
+  opacity: 50%;
+}
