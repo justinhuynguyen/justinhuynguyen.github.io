@@ -1,0 +1,883 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Englebert&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Quicksand:wght@300..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Courgette&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=New+Rocker&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Titan+One&display=swap");
+
+/*~~~~~~~~~~~~~index page~~~~~~~~~~~~~~~*/
+
+:root {
+	--horse-cyan: #3fd7e2;
+	--rat-green: #2cc04e;
+	--butterfly-pink: #e72cd2;
+	--monkey-red: #e72c2c;
+
+	--horse-bg: #3fd7e2;
+	--horse-text: #F8F6F0;
+}
+
+html.index-page body {
+	background-color: #F8F6F0;
+	margin: 0;
+	padding: 24px;
+}
+
+html.index-page h1,
+html.index-page p,
+html.index-page nav {
+	font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+html.index-page h1 {
+	color: #c246dc;
+	margin: 0 0 12px 1%;
+	letter-spacing: 0.5em;
+}
+
+html.index-page p {
+	margin: 0 0 0 40%;
+	font-size: 17px;
+	letter-spacing: 0.2em;
+}
+
+html.index-page h2 {
+	letter-spacing: 0.3em;
+}
+
+html.index-page .horse-color a:link,
+html.index-page .horse-color a:visited {
+	color: #111111;
+	text-decoration: none;
+}
+
+html.index-page .horse-color a:hover,
+html.index-page .horse-color a:focus {
+	color: var(--horse-cyan);
+}
+
+html.index-page .rat-color a:link,
+html.index-page .rat-color a:visited {
+	color: #111111;
+	text-decoration: none;
+}
+
+html.index-page .rat-color a:hover,
+html.index-page .rat-color a:focus {
+	color: var(--rat-green);
+}
+
+html.index-page .butterfly-color a:link,
+html.index-page .butterfly-color a:visited {
+	color: #111111;
+	text-decoration: none;
+}
+
+html.index-page .butterfly-color a:hover,
+html.index-page .butterfly-color a:focus {
+	color: var(--butterfly-pink);
+}
+
+html.index-page .monkey-color a:link,
+html.index-page .monkey-color a:visited {
+	color: #111111;
+	text-decoration: none;
+}
+
+html.index-page .monkey-color a:hover,
+html.index-page .monkey-color a:focus {
+	color: var(--monkey-red);
+}
+
+html.index-page .rat-color:hover {
+	color: var(--rat-green);
+}
+
+html.index-page .butterfly-color:hover {
+	color: var(--butterfly-pink);
+}
+
+html.index-page .monkey-color:hover {
+	color: var(--monkey-red);
+}
+
+html.index-page .animal-nav {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	gap: 24px;
+	align-items: end;
+	text-align: center;
+	margin-top: 48px;
+}
+
+html.index-page .animal-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-top: 30%;
+}
+
+html.index-page .img-stack {
+	display: grid;
+	width: 100%;
+	max-width: 240px;
+	height: 260px;
+	flex-shrink: 0;
+	margin: 0 auto;
+}
+
+html.index-page .img-stack img {
+	grid-column: 1;
+	grid-row: 1;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+html.index-page .img-stack .img-hover {
+	display: none;
+}
+
+html.index-page .animal-card:hover .img-default {
+	display: none;
+}
+
+html.index-page .animal-card:hover .img-hover {
+	display: block;
+}
+
+html.index-page .animal-card h2 {
+	position: relative;
+	z-index: 2;
+	margin-top: 24px;
+	margin-bottom: 0;
+}
+
+html.index-page .animal-card .butterfly-color {
+	margin-top: 80px;
+}
+
+@media (min-width: 60em) {
+	html.index-page {
+		height: 13.75em;
+	}
+
+	html.index-page .top-bar {
+		position: sticky;
+		justify-content: space-between;
+		margin-left: 0;
+		font-size: 1em;
+	}
+
+	html.index-page nav, html.index-page nav.expand {
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		gap: 20px;
+		width: auto;
+		padding: 0;
+	}
+
+	html.index-page .star-logo {
+		position: static;
+	}
+
+	html.index-page .star-logo svg {
+		width: 11.25em;
+		position: relative;
+		top: 1.25em;
+	}
+
+	html.index-page .row-top {
+		display: grid;
+		grid-template-columns: 1fr 2fr;
+		gap: 20px;
+	}
+
+	html.index-page .row-top p {
+		font-size: 1.26em;
+	}
+
+	html.index-page h1 {
+		font-size: 2em;
+	}
+
+	html.index-page .full-width-p {
+		font-size: 1.26em;
+	}
+
+	html.index-page .row-top img {
+		width: 25em;
+	}
+
+	html.index-page {
+		font-size: 1.26em;
+		line-height: 2em;
+	}
+
+	html.index-page .menu {
+		display: none;
+	}
+}
+
+@media only screen and (prefers-color-scheme: dark) {
+	html.index-page body {
+		background-color: #0A0A0A ;
+	}
+
+	html.index-page .horse-color a:link, html.index-page .horse-color a:visited {
+		color: white;
+		text-decoration: none;
+	}
+
+	html.index-page .horse-color a:hover, html.index-page .horse-color a:focus {
+		color: var(--horse-cyan);
+	}
+
+	html.index-page .rat-color a:link, html.index-page .rat-color a:visited {
+		color: white;
+		text-decoration: none;
+	}
+
+	html.index-page .rat-color a:hover, html.index-page .rat-color a:focus {
+		color: var(--rat-green);
+	}
+
+	html.index-page .butterfly-color a:link, html.index-page .butterfly-color a:visited {
+		color: white;
+		text-decoration: none;
+	}
+
+	html.index-page .butterfly-color a:hover, html.index-page .butterfly-color a:focus {
+		color: var(--butterfly-pink);
+	}
+
+	html.index-page .monkey-color a:link, html.index-page .monkey-color a:visited {
+		color: white;
+		text-decoration: none;
+	}
+
+	html.index-page .monkey-color a:hover, html.index-page .monkey-color a:focus {
+		color: var(--monkey-red);
+	}
+
+
+	html.index-page p {
+		color: white;
+	}
+
+	html.index-page h1 {
+		color: #c246dc;
+	}
+
+	html.index-page .heart-graphic path {
+			fill: #ffffff;
+		}
+
+	html.index-page .heart-link:hover .heart-graphic path {
+		fill: #c246dc;
+	}
+}
+
+.heart-graphic {
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	width: 70px;
+	max-width: 120px;
+	height: auto;
+	margin: 0;
+	z-index: 10;
+	overflow: visible;
+}
+
+.heart-link {
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	display: inline-block;
+	z-index: 10;
+}
+
+.heart-graphic {
+	display: block;
+	width: 70px;
+	max-width: 120px;
+	height: auto;
+	margin: 0;
+	overflow: visible;
+}
+
+.heart-graphic path {
+	fill: #000000;
+}
+
+.heart-link:hover .heart-graphic path {
+	fill: #c246dc;
+}
+
+/*~~~~~~~~~~~~~~~~~horse page~~~~~~~~~~~~~~~~~*/
+
+html.horse-page body.horse-bg {
+	background-color: var(--horse-bg);
+}
+
+html.horse-page h1, html.horse-page p {
+	font-family: "Courgette", sans-serif;
+	font-weight: 300;
+	color: var(--horse-text);
+}
+
+html.horse-page p {
+	font-size: 1.3em;
+}
+
+html.horse-page .horse-row {
+	display: flex;
+	gap: 16px;
+	align-items: center;
+}
+
+html.horse-page .horse-row img {
+	flex: 1 1 0;
+	min-width: 0;
+	width: 100%;
+	height: 300px;
+	object-fit: cover;
+}
+
+html.horse-page .page-frame {
+	max-width: 960px;
+	margin: 0 auto;
+	margin-top: 60px;
+	padding: 20px;
+	text-align: center;
+	border: 36px solid transparent;
+	border-image: url("../images/white-border-800.png") 120 / 36px / 0 round;
+	box-sizing: border-box;
+}
+
+html.horse-page .horse-content {
+	max-width: 960px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+@media (min-width: 60em) {
+	html.horse-page .page-frame {
+		margin-top: 80px;
+		padding: 20px;
+	}
+
+	html.horse-page .horse-row {
+		gap: 16px;
+	}
+
+	html.horse-page .horse-row img {
+		height: 300px;
+	}
+
+	html.horse-page p {
+		font-size: 1.3em;
+	}
+}
+
+@media only screen and (prefers-color-scheme: dark) {
+
+	html.horse-page body.horse-bg {
+		background-color: #084c5c;
+	}
+}
+
+.horse-page .heart-graphic path {
+	fill: #ffffff;
+}
+
+.horse-page .heart-link:hover .heart-graphic path {
+	fill: black;
+}
+
+/*~~~~~~~~~~~~~~~~~rat page~~~~~~~~~~~~~~~~~*/
+
+
+html.rat-page, html.rat-page * {
+	box-sizing: border-box;
+}
+
+html.rat-page, html.rat-page body {
+	min-height: 100dvh;
+	margin: 0;
+	padding: 0;
+	overflow-x: clip;
+}
+
+html.rat-page body {
+	background-color: #2cc04e;
+	display: grid;
+	grid-template-columns: minmax(70px, 24vw) minmax(0, 1fr) minmax(70px, 28vw);
+	grid-template-rows: auto auto auto;
+	align-items: start;
+	gap: 8px;
+	padding-bottom: 24px;
+}
+
+html.rat-page h1, html.rat-page p {
+	font-family: "New Rocker", sans-serif;
+	font-weight: 300;
+}
+
+html.rat-page h1 {
+	font-size: clamp(1.6rem, 4.5vw, 3em);
+	margin: 0;
+}
+
+html.rat-page header {
+	grid-column: 1 / -1;
+	grid-row: 1;
+	padding: 16px 16px 0 20px;
+}
+
+html.rat-page img {
+	max-width: 100%;
+	height: auto;
+	padding: 0;
+	display: block;
+}
+
+html.rat-page #rat2 {
+	grid-column: 1;
+	grid-row: 2;
+	align-self: start;
+	justify-self: start;
+	width: 18vw;
+	min-width: 64px;
+	margin-top: 12px;
+	margin-left: 12px;
+}
+
+html.rat-page #rat3 {
+	grid-column: 1;
+	grid-row: 3;
+	align-self: end;
+	justify-self: start;
+	width: 22vw;
+	min-width: 72px;
+	padding: 12px;
+	margin-top: 16px;
+	margin-left: 16px;
+}
+
+html.rat-page p {
+	grid-column: 2;
+	grid-row: 2;
+	margin: 8px 6px;
+	font-size: 1.5em;
+	line-height: 1.35;
+}
+
+html.rat-page #rat1 {
+	grid-column: 3;
+	grid-row: 3;
+	align-self: end;
+	justify-self: end;
+	width: 40vw;
+	min-width: 100px;
+	transform: translateX(10%);
+}
+
+html.rat-page #rat4 {
+	grid-column: 2;
+	grid-row: 3;
+	align-self: center;
+	justify-self: center;
+	width: 100%;
+	max-width: 260px;
+	margin-top: 16px;
+}
+
+html.rat-page #rat5 {
+	grid-column: 3;
+	grid-row: 2;
+	justify-self: end;
+	width: 18vw;
+	min-width: 60px;
+	margin-top: 12px;
+	margin-right: 12px;
+}
+
+@media (min-width: 60em) {
+	html.rat-page, html.rat-page body {
+		height: 100dvh;
+		overflow: hidden;
+		padding-bottom: 0;
+	}
+
+	html.rat-page body {
+		background-color: #2cc04e;
+		display: grid;
+		grid-template-columns: auto 1fr auto;
+		grid-template-rows: auto 1fr 1fr;
+		align-items: start;
+		gap: 0;
+	}
+
+	html.rat-page header {
+		margin-left: 20px;
+		padding: 0;
+	}
+
+	html.rat-page h1 {
+		font-size: 3em;
+	}
+
+	html.rat-page p {
+		grid-column: 2;
+		grid-row: 2;
+		margin: 0 1rem;
+		font-size: 2em;
+		line-height: normal;
+	}
+
+	html.rat-page #rat2 {
+		grid-column: 1;
+		grid-row: 2;
+		align-self: start;
+		justify-self: start;
+		max-width: none;
+		max-height: none;
+		width: 20vw;
+		height: auto;
+		padding: 0;
+		margin-top: 0;
+		margin-left: 80px;
+	}
+
+	html.rat-page #rat3 {
+		grid-column: 1;
+		grid-row: 3;
+		align-self: end;
+		justify-self: start;
+		max-width: none;
+		max-height: none;
+		width: 22vw;
+		height: auto;
+		padding: 50px;
+		margin-top: 0;
+		margin-bottom: 150px;
+		margin-left: 150px;
+	}
+
+	html.rat-page #rat1 {
+		grid-column: 3;
+		grid-row: 3;
+		align-self: end;
+		justify-self: end;
+		max-width: none;
+		max-height: none;
+		width: 36vw;
+		height: auto;
+		padding: 0;
+		transform: translate(10%, 1%);
+	}
+
+	html.rat-page #rat4 {
+		grid-column: 2;
+		grid-row: 3;
+		align-self: center;
+		justify-self: center;
+		max-width: 150%;
+		max-height: 100%;
+		width: 100%;
+		height: auto;
+		padding: 0;
+		margin-top: 0;
+		margin-bottom: 150px;
+	}
+
+	html.rat-page #rat5 {
+		grid-column: auto;
+		grid-row: auto;
+		justify-self: auto;
+		max-width: none;
+		margin-top: 0;
+		margin-right: 0;
+		margin-left: 90px;
+		width: 50%;
+	}
+}
+
+@media only screen and (prefers-color-scheme: dark) {
+
+	html.rat-page body {
+		background-color: #12611f;
+	}
+}
+
+.rat-page .heart-link,
+.rat-page .heart-graphic {
+	top: 20px;
+	bottom: auto;
+	right: 20px;
+}
+
+.rat-page .heart-link:hover .heart-graphic path {
+	fill: white;
+}
+
+/*~~~~~~~~~~~~~~~~~butterfly page~~~~~~~~~~~~~~~~~*/
+
+
+html.butterfly-page, html.butterfly-page * {
+	box-sizing: border-box;
+}
+
+html.butterfly-page, html.butterfly-page body {
+	margin: 0;
+	width: 100%;
+	min-height: 100dvh;
+	overflow-x: clip;
+}
+
+html.butterfly-page body {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	grid-template-rows: auto repeat(4, minmax(0, 1fr)) auto;
+	gap: 8px;
+	padding: 12px 20px;
+	background-image: url("../images/background.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+html.butterfly-page h1, html.butterfly-page p {
+	font-family: "Henny Penny", sans-serif;
+	font-weight: 300;
+	color: #e72cd2;
+}
+
+html.butterfly-page header {
+	grid-column: 1 / -1;
+	grid-row: 1;
+	z-index: 3;
+}
+
+html.butterfly-page header h1 {
+	margin: 16px auto 8px;
+	line-height: 1.15;
+	font-size: clamp(1.35rem, 3.5vw, 2em);
+	text-align: center;
+	margin-left: 200px;
+}
+
+html.butterfly-page .gif-1 {
+	grid-column: 1;
+	grid-row: 2;
+	transform: rotate(-10deg);
+}
+
+html.butterfly-page .gif-2 {
+	grid-column: 3;
+	grid-row: 2;
+	transform: rotate(8deg);
+}
+
+html.butterfly-page .gif-3 {
+	grid-column: 6;
+	grid-row: 2;
+	transform: rotate(12deg);
+}
+
+html.butterfly-page .gif-4 {
+	grid-column: 2;
+	grid-row: 4;
+	transform: rotate(-6deg);
+}
+
+html.butterfly-page .gif-5 {
+	grid-column: 4;
+	grid-row: 3;
+	transform: rotate(6deg);
+}
+
+html.butterfly-page .gif-6 {
+	grid-column: 5;
+	grid-row: 4;
+	transform: rotate(-12deg);
+}
+
+html.butterfly-page p {
+	grid-column: 1 / -1;
+	grid-row: 6;
+	margin: 0 auto;
+	padding: 8px 14px;
+	border-radius: 12px;
+	line-height: 1.35;
+	z-index: 3;
+	font-size: clamp(1rem, 2.4vw, 2em);
+	text-align: center;
+}
+
+html.butterfly-page .gif-1, html.butterfly-page .gif-2, html.butterfly-page .gif-3, html.butterfly-page .gif-4, html.butterfly-page .gif-5, html.butterfly-page .gif-6 {
+	display: block;
+	width: auto;
+	height: auto;
+	max-width: 18vw;
+	max-height: 20dvh;
+	object-fit: contain;
+	align-self: center;
+	justify-self: center;
+	z-index: 2;
+}
+
+@media (min-width: 60em) {
+	html.butterfly-page, html.butterfly-page body {
+		height: 100dvh;
+		overflow: hidden;
+	}
+
+	html.butterfly-page header h1 {
+		margin: 20px;
+		margin-left: 800px;
+		line-height: 1.1;
+		font-size: 2em;
+		text-align: left;
+	}
+
+	html.butterfly-page p {
+		font-size: 2em;
+	}
+}
+
+.butterfly-page .heart-link, .butterfly-page .heart-graphic {
+	position: fixed;
+	bottom: 200px;
+	right: 20px;
+	top: auto;
+}
+
+.butterfly-page .heart-graphic path {
+	fill: #e72cd2;
+}
+
+.butterfly-page .heart-link:hover .heart-graphic path {
+	fill: #ffffff;
+}
+/*~~~~~~~~~~~~~~~~~monkey page~~~~~~~~~~~~~~~~~*/
+
+html.monkey-page, html.monkey-page * {
+	box-sizing: border-box;
+}
+
+html.monkey-page, html.monkey-page body {
+	margin: 0;
+	padding: 0;
+	width: 100%;
+	height: 100vh;
+	overflow: hidden;
+	background-color: #e5392b;
+}
+
+html.monkey-page body {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+html.monkey-page h1, html.monkey-page p {
+	font-family: "Titan One", sans-serif;
+	font-weight: 100;
+	margin: 0;
+}
+
+html.monkey-page header {
+	flex: 0 0 auto;
+	min-height: 0;
+	padding: 0.75rem 1.25rem;
+}
+
+html.monkey-page header p {
+	margin-top: 12px;
+	max-width: 100%;
+	line-height: 1.25;
+	letter-spacing: 1em;
+	font-size:  1.2em;
+}
+
+html.monkey-page .bottom-stage {
+	position: relative;
+	flex: 1 1 auto;
+	min-height: 0;
+	width: 100%;
+	display: flex;
+	align-items: flex-end;
+}
+
+html.monkey-page .monkey-row {
+	position: relative;
+	z-index: 2;
+	display: flex;
+	flex-direction: row;
+	align-items: flex-end;
+	justify-content: center;
+	gap: 0.25rem;
+	width: 100%;
+	padding: 0 0.5rem;
+}
+
+html.monkey-page .monkey-row img {
+	flex: 1 1 0;
+	min-width: 0;
+	max-width: 20vw;
+	max-height: 28vh;
+	width: auto;
+	height: auto;
+	object-fit: contain;
+}
+
+html.monkey-page #monkey6 {
+	position: absolute;
+	left: 0;
+	bottom: -90px;
+	transform: none;
+	z-index: 1;
+	width: 100%;
+	max-width: none;
+	height: auto;
+	object-fit: fill;
+}
+
+@media (min-width: 60em) {
+	html.monkey-page #monkey6 {
+		left: 0;
+		bottom: -200px;
+		transform: none;
+		width: 100%;
+		max-width: none;
+		height: auto;
+		object-fit: fill;
+	}
+
+	html.monkey-page header p {
+		letter-spacing: 1em;
+		font-size: 1.5em;
+		margin-top: 20px;
+
+	}
+}
+
+@media only screen and (prefers-color-scheme: dark) {
+
+	html.monkey-page body {
+		background-color: #8f1910;
+	}
+}
+
+.monkey-page .heart-link, .monkey-page .heart-graphic {
+	top: 20px;
+	bottom: auto;
+	right: 20px;
+}
+
+.monkey-page .heart-link:hover .heart-graphic path {
+	fill: #ffffff;
+}
