@@ -1,0 +1,271 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Englebert&family=Quicksand:wght@300..700&display=swap');
+
+:root {
+	--bg-beige:#eee8de;
+	--text-blue: #52b0cd;
+	--header-orange: #cd9652;
+	--link-pink: #dca3d9;
+	--hover-green: #a8e0a5;
+	--active-yellow: #dee0a5;
+	--dark-grey: #6b6660;
+}
+
+body {
+	background-color: var(--bg-beige);
+	margin: 0;
+	padding: 0;
+}
+
+h1, p, nav {
+	font-family: Englebert, sans-serif;
+}
+
+header {
+	display: block;
+	width: 100%;
+}
+
+#rainbowdolphins {
+	width: 100%;
+	/*height: 220px;*/
+	height: 11.25em;
+}
+
+main {
+	padding: 15px;
+}
+
+.dolphin-article {
+	display: flex;
+	flex-direction: column ;
+	align-items: center;
+	gap: 30px;
+	max-width: 900px;
+	margin: 0 auto;
+}
+
+.content-row {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	margin-bottom: 40px;
+}
+
+.row-top {
+	/*display: flex;*/
+	display: block;
+	/*align-items: flex-start;
+	gap: 30px;
+	width: 100%;
+	margin-bottom: 20px;*/
+
+	width: 100%;
+}
+
+.row-top p {
+	flex: 1;
+	/*font-size: 1.26em;*/
+	font-size: 1em;
+	line-height: 2em;
+	margin: 0;
+}
+
+.row-top img {
+
+	float: left;
+  width: 15em;
+  height: auto;
+  margin-right: 20px;
+  margin-bottom: 10px;
+}
+
+.full-width-p {
+	width: 100%;
+	/*font-size: 1.26em;*/
+	font-size: 1em;
+	line-height: 2em;
+	margin: 0;
+}
+
+.text-column {
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+	width: 100%;
+}
+
+.text-column p {
+	flex: 1;
+	width: 50%;
+	font-size: 1.2em;
+	line-height: 1.4em;
+	margin:0;
+}
+
+
+p {
+	color: var(--text-blue);
+}
+
+h1 {
+	color: var(--header-orange);
+	/*Change this*/
+	font-size: 1.7em;
+}
+
+a:link, a:visited {
+  color: var(--link-pink);
+  text-decoration: none;
+}
+
+a:hover{
+	color: var(--hover-green);
+}
+
+a:active {
+	color: var(--active-yellow);
+}
+
+
+img:active{
+	opacity: 0.5;
+}
+
+.top-bar {
+  /*position: sticky;*/
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  /*align-items: left;*/
+  /*justify-content: space-between;*/
+  justify-content: flex-start;
+  width: 100%;
+  padding: 1px;
+  background-color: var(--bg-beige);
+  font-size: .9em;
+  margin-left: -40px;
+}
+
+.nav-spacer {
+  width: 3.75em;
+}
+
+
+nav h1 {
+  margin: 0; 
+}
+
+.star-logo svg {
+  display: block;
+  /*width: 190px; */
+  width: 9.375em;
+  height: auto;
+  /*position: relative;
+  top: 20px;*/
+}
+
+.star-logo {
+  position: absolute;
+  top: 12.5rem;    
+  right: -3.4375rem;  
+}
+
+svg{
+	fill: var(--link-pink);
+}
+
+svg:active{
+	fill: var(--active-yellow);
+}
+
+svg:hover{
+	fill: var(--hover-green);
+}
+
+@media (min-width: 60em) {
+
+		#rainbowdolphins {
+			height: 13.75em;
+		}
+	  
+	  .top-bar {
+	  		position: sticky;
+        justify-content: space-between;
+        margin-left: 0;
+        font-size: 1em;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .star-logo {
+        position: static;
+    }
+
+    .star-logo svg {
+        width: 11.25em;
+        position: relative;
+        top: 1.25em;
+    }
+
+    .row-top {
+			/*display: flex;
+			align-items: flex-start;*/
+			display: grid;
+      grid-template-columns: 1fr 2fr; 
+      gap: 20px;
+	
+		}
+
+		.row-top p {
+			font-size: 1.26em;
+		}
+
+		h1 {
+			font-size: 2em;
+		}
+
+		.full-width-p {
+			font-size: 1.26em;
+		}
+
+		.row-top img {
+		  width: 25em;
+		}
+}
+
+@media only screen and (prefers-color-scheme: dark) {
+  body, .top-bar {
+    background-color: var(--dark-grey);
+  }
+
+  a:link, a:visited {
+    color: var(--hover-green);
+  }
+
+  a:hover {
+  	color: var(--link-pink);
+  }
+
+  a:active {
+		color: var(--active-yellow);
+	}
+
+	svg {
+		fill: var(--hover-green) ;
+	}
+
+	p {
+		color: var(--header-orange);
+	}
+
+	h1 {
+		color: var(--text-blue);
+	}
+}
