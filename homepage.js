@@ -55,7 +55,7 @@ if (day == 1) {
   listColor = "#ff6200"; // orange and blue
   listHover = "#0029ff";
 } else if (day == 4) {
-  headingColor = "#ffffff"; // white and purple 
+  headingColor = "#e400ff"; // white and purple 
   headingHover = "#6a00ff"; 
 
   paragraphColor = "#33ff00"; // lime and black
